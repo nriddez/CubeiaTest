@@ -1,0 +1,72 @@
+/* === Lobby Container === */
+.Lobby {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Optional page title (if used outside navbar) */
+.Lobby > h1 {
+  align-self: center; /* centers the title horizontally */
+  margin-bottom: 20px;
+}
+
+/* Filters container */
+.filters {
+  display: flex;
+  flex-direction: column; /* stack category & studio rows */
+  gap: 16px;              /* space between rows */
+  width: 100%;
+}
+
+/* Category row */
+.category-thumbnails-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Studio row */
+.studio-thumbnails-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Optional: make games start from top left */
+.GameList > div {
+  flex: 0 0 auto; /* keep each game card its size */
+}
+
+/* Game list container */
+.GameList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center; /* center all game cards */
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 600px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .category-thumbnails-row,
+  .studio-thumbnails-row {
+    justify-content: center;
+  }
+
+  .GameList {
+    justify-content: center;
+  }
+}

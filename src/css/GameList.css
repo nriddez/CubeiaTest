@@ -1,0 +1,22 @@
+
+/* 
+  .GameList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center; 
+    width: 100%;
+    max-width: 1200px;
+  } */
+  
+  .GameList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* 200px per card, expand if space */
+    justify-items: center;       /* center cards in each column */
+    gap: 16px;                   /* space between cards */
+    width: 100%;
+    max-width: 1200px;           /* optional, max width */
+    margin: 0 auto;              /* center the grid itself horizontally */
+    padding: 10px 0;
+  }
+  

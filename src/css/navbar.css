@@ -1,0 +1,53 @@
+/* === Navbar layout === */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* title till vänster, currency till höger */
+    width: 100vw;
+    padding: 20px 24px;
+    background-color: #2b2b3a;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+  }
+
+  body {
+    margin: 0;
+    padding-top: 100px; /* same or slightly more than navbar height */
+    background-color: #2b2b3a; /* or whatever background you use */
+    font-family: 'Roboto', sans-serif;
+  }  
+  
+  /* === Title centered horizontally === */
+  .navbar h1 {
+    color: #eee;
+    font-size: 30px;
+    flex: 1;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .navbar-right {
+    display: flex;
+    align-items: baseline; /* keeps currency and search aligned */
+    gap: 10px; /* space between currency and search */
+    justify-content: baseline; /* stick to right edge */
+    margin-right: 5px;
+    margin-bottom: 0;
+    margin-top: 40px;
+    
+  }
+  
+  /* Hover/focus */
+  .CurrencyFilter select:hover,
+  .CurrencyFilter select:focus {
+    background-color: #3a3a57;
+    border-color: #7a5cf4;
+    box-shadow: 0 0 6px rgba(122, 92, 244, 0.5);
+  }
+  

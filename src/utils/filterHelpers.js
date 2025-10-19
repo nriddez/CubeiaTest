@@ -1,0 +1,1 @@
+// Funktioner for filtrering baserat pa valda filter
